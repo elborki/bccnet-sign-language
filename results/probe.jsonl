@@ -1,0 +1,24 @@
+{"time": "2026-11-14 23:07", "rep": "raw (input, time-averaged)", "dim": 106, "probe_acc": 0.7699147462844849, "probe_std": 0.003751400968689038, "n_signers": 3}
+{"time": "2026-11-14 23:07", "rep": "bones (raw lengths, no motion)", "dim": 41, "probe_acc": 0.5834802786509196, "probe_std": 0.00864269060721475, "n_signers": 3}
+{"time": "2026-11-14 23:07", "rep": "bones_n (lengths / shoulder width)", "dim": 40, "probe_acc": 0.5271898706754049, "probe_std": 0.008034553657612103, "n_signers": 3}
+{"time": "2026-11-14 23:07", "rep": "model: sd_cnn.pt", "dim": 256, "probe_acc": 0.7552174925804138, "probe_std": 0.007496321929097162, "n_signers": 3, "model": "cnn", "mode": "sd", "test": "", "aug": true, "seed": 0, "test_acc": 0.9804166666666667}
+{"time": "2026-11-14 23:07", "rep": "model: sd_transformer.pt", "dim": 128, "probe_acc": 0.5431363781293234, "probe_std": 0.00394916562081876, "n_signers": 3, "model": "transformer", "mode": "sd", "test": "", "aug": true, "seed": 0, "test_acc": 0.9920833333333333}
+{"time": "2026-11-14 23:07", "rep": "model: si_t02_cnn.pt", "dim": 256, "probe_acc": 0.7675631642341614, "probe_std": 0.003330468492497974, "n_signers": 3, "model": "cnn", "mode": "si", "test": "02", "aug": true, "seed": 0, "test_acc": 0.8203711014607186}
+{"time": "2026-11-14 23:07", "rep": "model: si_t02_transformer.pt", "dim": 128, "probe_acc": 0.560185174147288, "probe_std": 0.01266821519348118, "n_signers": 3, "model": "transformer", "mode": "si", "test": "02", "aug": true, "seed": 0, "test_acc": 0.7759573628108962}
+{"time": "2026-11-14 23:11", "rep": "raw (input, time-averaged)", "dim": 106, "probe_acc": 0.7699147462844849, "probe_std": 0.003751400968689038, "n_signers": 3}
+{"time": "2026-11-14 23:11", "rep": "raw, norm=center (time-averaged)", "dim": 106, "probe_acc": 0.816504955291748, "probe_std": 0.003961445199063503, "n_signers": 3}
+{"time": "2026-11-14 23:11", "rep": "raw, norm=center_hand (time-averaged)", "dim": 106, "probe_acc": 0.8236331144968668, "probe_std": 0.004543085603696964, "n_signers": 3}
+{"time": "2026-11-14 23:11", "rep": "bones (raw lengths, no motion)", "dim": 41, "probe_acc": 0.5834802786509196, "probe_std": 0.00864269060721475, "n_signers": 3}
+{"time": "2026-11-14 23:11", "rep": "bones_n (lengths / shoulder width)", "dim": 40, "probe_acc": 0.5271898706754049, "probe_std": 0.008034553657612103, "n_signers": 3}
+{"time": "2026-11-15 00:20", "rep": "raw (input, time-averaged)", "dim": 106, "probe_acc": 0.7699147462844849, "probe_std": 0.003751400968689038, "n_signers": 3}
+{"time": "2026-11-15 00:20", "rep": "raw, norm=center (time-averaged)", "dim": 106, "probe_acc": 0.816504955291748, "probe_std": 0.003961445199063503, "n_signers": 3}
+{"time": "2026-11-15 00:20", "rep": "raw, norm=center_hand (time-averaged)", "dim": 106, "probe_acc": 0.8236331144968668, "probe_std": 0.004543085603696964, "n_signers": 3}
+{"time": "2026-11-15 00:20", "rep": "bones (raw lengths, no motion)", "dim": 41, "probe_acc": 0.5834802786509196, "probe_std": 0.00864269060721475, "n_signers": 3}
+{"time": "2026-11-15 00:20", "rep": "bones_n (lengths / shoulder width)", "dim": 40, "probe_acc": 0.5271898706754049, "probe_std": 0.008034553657612103, "n_signers": 3}
+{"time": "2026-11-15 00:22", "rep": "raw (input, time-averaged)", "dim": 106, "probe_acc": 0.7699147462844849, "probe_std": 0.003751400968689038, "n_signers": 3}
+{"time": "2026-11-15 00:22", "rep": "raw, norm=center (time-averaged)", "dim": 106, "probe_acc": 0.816504955291748, "probe_std": 0.003961445199063503, "n_signers": 3}
+{"time": "2026-11-15 00:22", "rep": "raw, norm=center_hand (time-averaged)", "dim": 106, "probe_acc": 0.8236331144968668, "probe_std": 0.004543085603696964, "n_signers": 3}
+{"time": "2026-11-15 00:22", "rep": "raw, norm=center, parts=hands (time-avg)", "dim": 84, "probe_acc": 0.5307172139485677, "probe_std": 0.0065208537054141855, "n_signers": 3}
+{"time": "2026-11-15 00:22", "rep": "raw, norm=center, parts=face (time-avg)", "dim": 22, "probe_acc": 0.7616842786471049, "probe_std": 0.005717793807928845, "n_signers": 3}
+{"time": "2026-11-15 00:22", "rep": "bones (raw lengths, no motion)", "dim": 41, "probe_acc": 0.5834802786509196, "probe_std": 0.00864269060721475, "n_signers": 3}
+{"time": "2026-11-15 00:22", "rep": "bones_n (lengths / shoulder width)", "dim": 40, "probe_acc": 0.5271898706754049, "probe_std": 0.008034553657612103, "n_signers": 3}
